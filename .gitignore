@@ -6,3 +6,5 @@ gitlab/data/*
 sphinxsearch/data/*
 !sphinxsearch/data/.gitkeep
 nginx/config/nginx-web.conf
+config.bat
+node_modules
